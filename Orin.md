@@ -2,6 +2,7 @@ Name: Orin
 Race: Human  
 Class: Barbarian  
 Status: Dead  
+First Session: Session 1: Blood and Lightning  
 Player: Ian  
 One Unique Thing: "As the son of a blacksmith and a former squire, I possess a vast knowledge of arms and armor."  
 Death Session: Session 1: Blood and Lightning  
