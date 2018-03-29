@@ -11,6 +11,7 @@ _Orin's father was an accomplished blacksmith once he retired from the military.
 **First Session:** Session 1: Blood and Lightning  
 **Player:** Ian  
 **Status:** Dead  
+**Special Items:**
 
 **Death Session:** Session 1: Blood and Lightning  
 **Cause of Death:** Dragon / Tempting the DM's Dice  
