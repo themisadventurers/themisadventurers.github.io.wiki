@@ -1,8 +1,6 @@
-layout: alive
-character: Rorek
-player: Drew
-color: Red
-avatar: rorek.png
-race: Half-orc
-class: Fighter
-unique: '...'
+Name: Rorek  
+Race: Half-orc  
+Class: Fighter  
+Status: Alive  
+Player: Drew  
+One Unique Thing: 
