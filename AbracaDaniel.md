@@ -2,7 +2,7 @@
 **Race:** Human  
 **Class:** Wizard  
 **One Unique Thing:** 
-> "During his travels in the wilderness, Daniel believes he had a chance encounter with the High Druid. She dropped a beautiful dagger from her pouch. Daniel discovered the dagger, and it is now his mission to return the dagger to its owner."  
+> "During my travels in the wilderness, I believe I had a chance encounter with the High Druid. She dropped a beautiful dagger from her pouch. I discovered the dagger, and it is now my mission to return the dagger to its owner."  
 
 ***
 
