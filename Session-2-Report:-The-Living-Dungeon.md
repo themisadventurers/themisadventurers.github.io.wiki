@@ -8,13 +8,13 @@
 > Fard, Kasula, and Duvin prayed themselves away, leaving Daniel all alone with the creepy priest. When they returned, Daniel and the priest were gone! As they raced around the dugeon trying to find Daniel, the rooms and passageways became more and more confusing. Finally, upon a stroke of great luck, they stumbled back into the altar room to the sight of Daniel strapped to the altar, with the priest chanting over him. 
 
 ## What's Up With Each Character
-### [AbracaDaniel]({{baseurl}}/party/AbracaDaniel)
+### [AbracaDaniel](https://github.com/themisadventurers/themisadventurers.github.io/wiki/AbracaDaniel-Journal-2:-The-Living-Dungeon)
 After starting the session a bit absentmindedly, AbracaDaniel got kidnapped by a weird, creepy priest who attempted to sacrifice his body to an unknown god. Fortunately for Daniel, the party was able to rescue him just in time!
-### [Duvin]({{baseurl}}/party/Duvin)
+### [Duvin](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Duvin-Journal-1:-The-Living-Dungeon)
 Wanted by the Elf Queen for borrowing a set of stubborn armor ages ago and then being too stubborn to return it, Duvin was the light in the darkness of this dungeon. After living in the dungeon so long, he had most of the passageways figured out and was able to lead Fard and Kasula around until they rescued Daniel. 
-### [Fard]({{baseurl}}/party/Fard)
+### [Fard](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Fard-Journal-2:-The-Living-Dungeon)
 Overjoyed at the sight of Quellis, his love, Fard never had any doubt about accepting the mission to recover the dwarf and has no plans to do anything but turn him in to the Elf Queen as soon as possible. As a reward for his faithful servitute, Fard was gifted a tone deaf lute that loves to sing. 
-### [Kasula]({{baseurl}}/party/Kasula)
+### [Kasula](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Kasula-Journal-2:-The-Living-Dungeon)
 Gifted suspicious daggers by the Elf Queen before delving into the dungeon, Kasula never could quite trust Duvin though she let him guide her through the dungeon. After rescuing Daniel, she trusted in her relationship with the Prince of Shadows to guide them through a shadowy passage out of the dungeon, acquiring a pompous shadowy cloak during her passage which she can only hope is a gift.
-### [Rorik]({{baseurl}}/party/Rorik)
+### [Rorik](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Rorik-Journal-2:-The-Living-Dungeon)
 Rorik spent this session off on his own doing mercenary things. #Lame.
