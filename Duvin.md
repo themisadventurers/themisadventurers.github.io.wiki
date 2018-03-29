@@ -1,0 +1,8 @@
+layout: alive
+character: Duvin
+player: Ian
+color: Blue
+avatar: duvin.png
+race: Dwarf
+class: Paladin
+unique: '...'
