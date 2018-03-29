@@ -1,0 +1,8 @@
+layout: alive
+character: Fard
+player: Jon
+color: Yellow
+avatar: fard.png
+race: Wood Elf
+class: Bard
+unique: 'I&#39;m incredibly aroused by high fives.'
