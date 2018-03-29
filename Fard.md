@@ -9,3 +9,4 @@
 **First Session:** Session 1: Blood and Lightning  
 **Player:** Jon  
 **Status:** Alive  
+**Special Items:** A tone-deaf lute that likes to sing.
