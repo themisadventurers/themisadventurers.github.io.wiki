@@ -8,13 +8,13 @@
 > When fighting the orcs at the scouting camp, AbracaDaniel really let loose, dropping three of them with one shout and a shake of his staff! Unfortunately for him, he became the prime target and was quickly felled. He tried to shake death three times but failed to do so each time, finally to be saved just in time by Fard pouring a potion down his throat. Singing the same song, second verse, AbracaDaniel shot an evoked Acid Arrow at the leader of the orc special ops team in Briarfort and drew his attention, falling yet again. 
 
 ## What's Up With Each Character
-### [AbracaDaniel]({{baseurl}}/party/AbracaDaniel)
+### [AbracaDaniel](https://github.com/themisadventurers/themisadventurers.github.io/wiki/AbracaDaniel-Journal-3:-The-Orcish-Advance)
 The night before the party was meant to track the orcs, as AbracaDaniel was sleeping, his dagger came to life! Suddenly, it spoke: "I see you've found one of my daggers." Daniel immediately recognized the voice of the High Druid's. As he proclaimed his intent to return it, she responded "It is yours now, one of many like it." The next day, Daniel was a bit more shaken than usual and while trying to find the orc scouting party he lead the party straight into a disguisting, stinky river containing a few stale dead bodies. 
-### [Duvin]({{baseurl}}/party/Duvin)
+### [Duvin](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Duvin-Journal-2:-The-Orcish-Advance)
 Duvin took over, after the party dried themselves off, and was thoughtfully considering the way to go next to track the orcs. Unfortunately, the party stood around for too long and the stench of death on them attracted a pack of wolves that attacked the party, but quickly ran after seeing the might of the party. In both orc fights Duvin stood tall and strong, felling many orcs and never once falling himself. 
-### [Fard]({{baseurl}}/party/Fard)
+### [Fard](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Fard-Journal-3:-The-Orcish-Advance)
 Fard attempted to scare the wolves away (after they were already running off) and instead he accidentally attracted all the squirrels in the wood, which subsequently stampeded the party. When Fard encountered the opposing adventurers he raised a friendly hand and called out to them. However, when they spurned his friendly advances and spoke to him with contempt he shooed them away quickly. 
-### [Kasula]({{baseurl}}/party/Kasula)
+### [Kasula](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Kasula-Journal-3:-The-Orcish-Advance)
 Kasula shot to the top of a tree (much like a squirrel) after the squirrel stampede to try to get the party back on track. Fortunately, she was able to spot the orc scouting party setting fires in the Wood to try to hinder adventurers searching for them. This information was priceless to the party as Kasula was able to lead them safely out of the path of the fires.  
-### [Rorek]({{baseurl}}/party/Rorik)
+### [Rorek](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Rorik-Journal-3:-The-Orcish-Advance)
 Rorek brought the news of the Dwarf King's invocation of the 2nd Age Treaty to the Elf Queen and rejoined his party. He also came bearing important information about the Orc forces that the Dwarf King had him recover and compile into a report to be sent out to all major imperial leaders. As reward, the Dwarf King instructed him to keep Glazentorg, and to tell the Elf Queen, if asked, "You have owed me for a long time, let my agent keep his sword. Even still, you have not repaid your debt." 
