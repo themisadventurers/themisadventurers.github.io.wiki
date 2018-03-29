@@ -1,8 +1,8 @@
 layout: alive
-character: Rorik
+character: Rorek
 player: Drew
 color: Red
-avatar: rorik.png
+avatar: rorek.png
 race: Half-orc
 class: Fighter
 unique: '...'
