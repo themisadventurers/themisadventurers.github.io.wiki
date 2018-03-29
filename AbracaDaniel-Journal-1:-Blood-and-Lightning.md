@@ -1,4 +1,4 @@
-h2 class="AbracaDaniel-handwriting">Dear Diary,</h2>
+<h2 class="AbracaDaniel-handwriting">Dear Diary,</h2>
 
 Today was a very exciting day indeed! Today was the day I decided to leave home in search of the High Druid. I've had this dagger for more than a month now, and she never came and got it...no matter how many postings I left in the town square. 
 
