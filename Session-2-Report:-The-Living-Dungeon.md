@@ -16,5 +16,5 @@ Wanted by the Elf Queen for borrowing a set of stubborn armor ages ago and then 
 Overjoyed at the sight of Quellis, his love, Fard never had any doubt about accepting the mission to recover the dwarf and has no plans to do anything but turn him in to the Elf Queen as soon as possible. As a reward for his faithful servitute, Fard was gifted a tone deaf lute that loves to sing. 
 ### [Kasula](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Kasula-Journal-2:-The-Living-Dungeon)
 Gifted suspicious daggers by the Elf Queen before delving into the dungeon, Kasula never could quite trust Duvin though she let him guide her through the dungeon. After rescuing Daniel, she trusted in her relationship with the Prince of Shadows to guide them through a shadowy passage out of the dungeon, acquiring a pompous shadowy cloak during her passage which she can only hope is a gift.
-### [Rorik](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Rorik-Journal-2:-The-Living-Dungeon)
-Rorik spent this session off on his own doing mercenary things. #Lame.
+### [Rorek](https://github.com/themisadventurers/themisadventurers.github.io/wiki/Rorek-Journal-2:-The-Living-Dungeon)
+Rorek spent this session off on his own doing mercenary things. #Lame.
