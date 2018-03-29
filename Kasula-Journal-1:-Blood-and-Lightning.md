@@ -1,4 +1,4 @@
-<h2 class="{{page.author}}-handwriting">Journal</h2>
+<h2 class="kasula-handwriting">Journal</h2>
 <div  style="font-size:110%;margin:auto">
 <p>While attending to some business in Concord, I visited a local tavern called <em>The Harping Minstrel</em>. There I ran into Fard, a good friend of mine. We have both been in service of the Elf Queen, and have crossed paths often. Suddenly a man burst through the door, interrupting our chat. He loudly announced to the whole tavern, in the name of the Elf Queen, that she was seeking volunteers to go on a mission to a place called Boltstrike Pillar.</p>
 
@@ -36,6 +36,6 @@
 
 <p>Bearing the bodies of our fallen comrades, Orin and Quellis, we decided to go to the Court of Stars. Rorek parted ways with us, leaving on personal mercenary business. I hope that meeting with the Elf Queen will clear up this interesting plot we seemed to have found.</p>
 
-<h2 class="{{page.author}}-handwriting">- Kasula</h2>
+<h2 class="kasula-handwriting">- Kasula</h2>
 <br/>
 </div>
