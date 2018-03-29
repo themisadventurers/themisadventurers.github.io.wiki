@@ -1,0 +1,1 @@
+&copy; The Misadventurers 2018
