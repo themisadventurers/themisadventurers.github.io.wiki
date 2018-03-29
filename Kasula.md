@@ -9,3 +9,4 @@
 **First Session:** Session 1: Blood and Lightning  
 **Player:** Tanya  
 **Status:** Alive  
+**Special Items:** Two neatly polished daggers that appeared beside her after receiving a vision from the Elf Queen. A shadowy cloak with a pompous personality, somehow connected to the Prince of Shadows.
