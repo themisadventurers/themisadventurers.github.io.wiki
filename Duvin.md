@@ -1,8 +1,7 @@
-layout: alive
-character: Duvin
-player: Ian
-color: Blue
-avatar: duvin.png
-race: Dwarf
-class: Paladin
-unique: '...'
+Name: Duvin  
+Race: Dwarf  
+Class: Paladin  
+Status: Alive  
+First Session: Session 2: The Living Dungeon  
+Player: Ian  
+One unique Thing: 
