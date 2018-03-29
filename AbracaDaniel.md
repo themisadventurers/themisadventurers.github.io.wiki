@@ -1,8 +1,6 @@
-layout: alive
-character: AbracaDaniel
-player: Kyler
-color: Orange
-avatar: abracadaniel.png
-race: Human
-class: Wizard
-unique: 'During his travels in the wilderness, Daniel believes he had a chance encounter with the High Druid. She dropped a beautiful dagger from her pouch. Daniel discovered the dagger, and it is now his mission to return the dagger to its owner.'
+Name: AbracaDaniel, "Daniel"
+Race: Human
+Class: Wizard
+Status: Alive
+Player: Kyler
+One Unique Thing: "During his travels in the wilderness, Daniel believes he had a chance encounter with the High Druid. She dropped a beautiful dagger from her pouch. Daniel discovered the dagger, and it is now his mission to return the dagger to its owner."
