@@ -1,8 +1,6 @@
-layout: alive
-character: Fard
-player: Jon
-color: Yellow
-avatar: fard.png
-race: Wood Elf
-class: Bard
-unique: 'I&#39;m incredibly aroused by high fives.'
+Name: Fard  
+Race: Wood Elf  
+Class: Bard  
+Status: Alive  
+Player: Jon  
+One Unique Thing: "I'm incredibly aroused by high fives."
