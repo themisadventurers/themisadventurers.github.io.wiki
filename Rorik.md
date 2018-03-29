@@ -1,0 +1,8 @@
+layout: alive
+character: Rorik
+player: Drew
+color: Red
+avatar: rorik.png
+race: Half-orc
+class: Fighter
+unique: '...'
