@@ -9,3 +9,4 @@
 **First Session:** Session 1: Blood and Lightning  
 **Player:** Kyler  
 **Status:** Alive  
+**Special Items:** A mysterious dagger, left behind by the High Druid herself. The dagger eventually manifests a personality, as well as the ability to hold a spell.
